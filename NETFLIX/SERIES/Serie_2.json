@@ -1,0 +1,50 @@
+{
+    "Titulo": "Los simpsons",
+    "Director": "Joe Director",
+    "Categoria": "Comedia",
+    "Resumen": "Una familia tiene situaciones",
+    "Temporadas":[
+        {"Temporada":1,
+        "Capitulos": [
+            {"Titulo":"Capitulo 1",
+            "Duracion":1},
+            {"Titulo":"Capitulo 2",
+            "Duracion":2},
+            {"Titulo":"Capitulo 3",
+            "Duracion":3},
+            {"Titulo":"Capitulo 4",
+            "Duracion":4},
+            {"Titulo":"Capitulo 5",
+            "Duracion":5},
+            {"Titulo":"Capitulo 6",
+            "Duracion":6}
+
+        ],
+        "Duracion":6
+        },
+        {"Temporada":2,
+        "Capitulos": [
+            {"Titulo":"Capitulo 1",
+            "Duracion":1},
+            {"Titulo":"Capitulo 2",
+            "Duracion":2},
+            {"Titulo":"Capitulo 3",
+            "Duracion":3},
+            {"Titulo":"Capitulo 4",
+            "Duracion":4},
+            {"Titulo":"Capitulo 5",
+            "Duracion":5},
+            {"Titulo":"Capitulo 6",
+            "Duracion":6}
+
+        ],
+        "Duracion":6
+        }
+
+    ],
+    "Vistas": 10000000,
+    "Clasificacion": "B",
+    "Archivo": "./source/series/the_simpsons.mp4",
+    "Paises" : ["US", "MX"],
+    "Estrellas": 5
+}
